@@ -69,5 +69,3 @@ youtube-clone/
 
 🔗 [View Demo on GitHub Pages](https://your-username.github.io/youtube-clone-html-css/)
 
-
-This project is licensed under the [MIT License](LICENSE).
